@@ -36,32 +36,6 @@ correct role(s) or permission(s).
     }
     ```
 
-## Get the Current User
-
-Returns the information about the current user that is logged in.
-
-* Require Authentication: true
-* Request
-  * Method: GET
-  * URL: '/api/users/me'
-  * Body: none
-
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-     {
-	   "id": 1,
-	   "first_name": "Demo",
-	   "last_name": "Lition",
-	   "email": "demo@user.io",
-	   "username": "demo",
-	  }
-    ```
-
 ## Log In a User
 
 Logs in a current user with valid credentials and returns the current user's
@@ -214,7 +188,7 @@ Returns all the users.
 - Request
 
   - Method: GET
-  - URL: /users
+  - URL: /api/users
   - Body: none
 
 - Successful Response
@@ -239,6 +213,58 @@ Returns all the users.
     }
     ```
 
+## Get the Current User
+
+Returns the information about the current user that is logged in.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: '/api/users/me'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+	   "id": 1,
+	   "first_name": "Demo",
+	   "last_name": "Lition",
+	   "email": "demo@user.io",
+	   "username": "demo",
+	  }
+    ```
+
+## Get the Current User
+
+Returns the information about the current user that is logged in.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: '/api/users/me'
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+	   "id": 1,
+	   "first_name": "Demo",
+	   "last_name": "Lition",
+	   "email": "demo@user.io",
+	   "username": "demo",
+	  }
+    ```
+
 ## Edit User
 
 Updates and returns existing user in session.
@@ -247,7 +273,7 @@ Updates and returns existing user in session.
 - Request
 
   - Method: PUT
-  - URL: /users
+  - URL: /api/users/me
   - Headers:
 	  - Content-Type: application/json
   - Body: 
@@ -289,7 +315,7 @@ Returns all the questions.
 - Request
 
   - Method: GET
-  - URL: /questions
+  - URL: /api/questions
   - Body: none
 
 - Successful Response
