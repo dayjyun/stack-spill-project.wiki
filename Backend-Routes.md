@@ -388,13 +388,52 @@ Returns the details of a song specified by its ID.
 
 ## Create a Question
 
-Returns all the questions.
+Creates and returns a new question.
 
 -   Require Authentication: true
     
 -   Request
     
     -   Method: POST
+    -   URL: /api/questions
+    -   Body: 
+    
+		 ```json
+		{
+			"title":  "Question Title",
+			"body": "Question body",
+		}
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "Questions": [
+            {
+              "id": 1,
+              "userId": 1,
+              "title": "Question Title",
+              "body": "Question body",
+              "createdAt": "2022-09-13 21:00:00",
+              "updatedAt": "2022-09-13 21:00:00",
+            }
+          ]
+        }
+
+## Edit a Question
+
+Updates and returns an existing question.
+
+-   Require Authentication: true
+    
+-   Request
+    
+    -   Method: PUT
     -   URL: /api/questions
     -   Body: 
     
