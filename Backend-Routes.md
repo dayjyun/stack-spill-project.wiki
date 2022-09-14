@@ -359,7 +359,7 @@ Returns all the questions.
         
         -   Content-Type: application/json
     -   Body:
-        ```
+        ```json
         {
           "Questions": [
             {
@@ -380,7 +380,7 @@ Returns all the questions.
         
         -   Content-Type: application/json
     -   Body:
-        ```
+        ```json
         {
           "message": "Question couldn't be found",
           "statusCode": 404
