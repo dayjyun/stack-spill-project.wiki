@@ -9,6 +9,7 @@ All endpoints that require a current user to be logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
     {
       "message": "Authentication required",
@@ -27,6 +28,7 @@ correct role(s) or permission(s).
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
     {
       "message": "Forbidden",
@@ -49,6 +51,7 @@ Returns the information about the current user that is logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
      {
 	   "id": 1,
@@ -71,6 +74,7 @@ information.
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
     {
       "email": "demo@user.io",
@@ -83,6 +87,7 @@ information.
   * Headers:
     * Content-Type: application/json
   * Body:
+
     ```json
     {
       "id": 1,
