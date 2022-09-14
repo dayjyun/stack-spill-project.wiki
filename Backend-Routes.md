@@ -95,7 +95,7 @@ information.
       "lastName": "One",
       "email": "demo@user.com",
       "username": "demo",
-      "profileImage": ""
+      "profileImage": "Image URL"
       "token": "",
     }
     ```
@@ -150,7 +150,7 @@ user's information.
       "username": "demo",
       "email": "demo@user.io",
       "password": "hashed password",
-      "profile_image": "",
+      "profileImage": "Image URL",
     }
     ```
 
@@ -167,7 +167,7 @@ user's information.
       "lastName": "One",
       "username": "demo",
       "email": "demo@user.io",
-      "profile_image": "",
+      "profileImage": "Image URL",
       "token": ""
     }
     ```
@@ -203,5 +203,38 @@ user's information.
         "firstName": "First Name is required",
         "lastName": "Last Name is required"
       }
+    }
+    ```
+
+## Get all Users
+
+Returns all the users.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /users
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Users": [
+        {
+          "id": 1,
+          "firstName": "Demo",
+          "lastName": "One",
+          "username": "demo",
+          "email": "demo@user.io",
+          "profileImage": "Image URL"
+        }
+      ]
     }
     ```
