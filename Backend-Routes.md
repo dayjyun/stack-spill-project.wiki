@@ -342,7 +342,7 @@ Returns all the questions.
 
 ## Get Question by a Question's ID
 
-Returns all the questions.
+Returns the details of a song specified by its ID.
 
 -   Require Authentication: false
     
