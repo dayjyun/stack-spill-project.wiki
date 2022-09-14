@@ -434,7 +434,7 @@ Updates and returns an existing question.
 -   Request
     
     -   Method: PUT
-    -   URL: /api/questions
+    -   URL: /api/questions/questionId
     -   Body: 
     
 		 ```json
