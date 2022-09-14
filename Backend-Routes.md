@@ -1,3 +1,4 @@
+
 ## All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
@@ -8,7 +9,6 @@ All endpoints that require a current user to be logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "message": "Authentication required",
@@ -27,7 +27,6 @@ correct role(s) or permission(s).
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "message": "Forbidden",
@@ -50,30 +49,14 @@ Returns the information about the current user that is logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
-   {
-  "bio": "This is about me",
-  "email": "demo@aa.io",
-  "first_name": "Demo",
-  "id": 1,
-  "last_name": "Lition",
-  "num_followers": 3,
-  "num_following": 3,
-  "num_posts": 2,
-   },
-   "Posts": [
-	   {
-	  "caption": "my first instapix post! #tbh",
-      "created_at": "Mon, 12 Sep 2022 20:01:11 GMT",
-      "id": 1,
-      "num_comments": 1,
-      "num_likes": 1,
-      "post_url": "",
-      "updated_at": "Mon, 12 Sep 2022 20:01:11 GMT",
-      "user_id": 1
-    },
-   ] 
+     {
+	   "id": 1,
+	   "first_name": "Demo",
+	   "last_name": "Lition",
+	   "email": "demo@user.io",
+	   "username": "demo",
+	  }
     ```
 
 ## Log In a User
@@ -84,15 +67,14 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: '/api/auth/login'
+  * URL: '/api/session/'
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
-      "email": "john.smith@gmail.com",
-      "password": "secret password"
+      "email": "demo@user.io",
+      "password": "hashed password"
     }
     ```
 
@@ -101,20 +83,15 @@ information.
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
-      "email": "john.smith@gmail.com",
+      "firstName": "Demo",
+      "lastName": "One",
+      "email": "demo@user.com",
+      "username": "demo",
+      "profileImage": ""
       "token": "",
-      "username": "johnSmith",
-      "num_followers": 1,
-      "num_following": 1,
-      "num_posts": 1,
-      "profile_image": ""
-      "posts": []
     }
     ```
 
@@ -142,8 +119,8 @@ information.
       "message": "Validation error",
       "statusCode": 400,
       "errors": {
-        "email": "Email is required",
-        "password": "Password is required"
+         "email": "Email is required",
+         "password": "Password is required"
       }
     }
     ```
@@ -156,18 +133,18 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: '/api/auth/signup'
+  * URL: '/api/users'
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "firstName": "John",
-      "lastName": "Smith",
-      "username": "johnSmith",
-      "email": "john.smith@gmail.com",
-      "password": "secret password",
+      "firstName": "Demo",
+      "lastName": "One",
+      "username": "demo",
+      "email": "demo@user.io",
+      "password": "hashed password",
       "profile_image": "",
     }
     ```
@@ -181,10 +158,10 @@ user's information.
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
-      "username": "johnSmith",
-      "email": "john.smith@gmail.com",
+      "firstName": "Demo",
+      "lastName": "One",
+      "username": "demo",
+      "email": "demo@user.io",
       "profile_image": "",
       "token": ""
     }
