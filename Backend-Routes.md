@@ -238,3 +238,78 @@ Returns all the users.
       ]
     }
     ```
+
+## Edit User
+
+Updates and returns existing user in session.
+
+- Require Authentication: true
+- Request
+
+  - Method: PUT
+  - URL: /users
+  - Headers:
+	  - Content-Type: application/json
+  - Body: 
+
+	```json
+    {
+       "firstName": "Demo",
+       "lastName": "One",
+       "username": "newdemo",
+       "email": "demo@user.io",
+       "profileImage": "Image URL"
+    }
+    ```
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+	```json
+    {
+	    "id": 1,
+        "firstName": "Demo",
+        "lastName": "One",
+        "username": "newdemo",
+        "email": "demo@user.io",
+        "profileImage": "Image URL"
+        "createdAt": "2022-09-13 21:00:00",
+        "updatedAt": "2022-09-13 21:00:00",
+    }
+    ```
+
+## Get all Questions
+
+Returns all the questions.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /questions
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "Questions": [
+        {
+          "id": 1,
+          "title": "Question Title",
+          "body": "Question body",
+          "userId": "demo",
+          "createdAt": "2022-09-13 21:00:00",
+          "updatedAt": "2022-09-13 21:00:00",
+        }
+      ]
+    }
+    ```
