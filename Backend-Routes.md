@@ -425,6 +425,7 @@ Creates and returns a new question.
           ]
         }
 
+
 ## Edit a Question
 
 Updates and returns an existing question.
@@ -464,4 +465,75 @@ Updates and returns an existing question.
               "updatedAt": "2022-09-13 21:00:00",
             }
           ]
+        }
+        -   Error Response: Body validation error
+    
+    -   Status Code: 400
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+	    {
+	      "message": "Validation Error",
+          "statusCode": 400,
+          "errors": {
+            "title": "Question title is required",
+            "body": "Question body is required"
+          }
+        }
+        
+-   Error response: Couldn't find a Question with the specified id
+    
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Question couldn't be found",
+          "statusCode": 404
+        }
+
+## Delete a Question
+
+Deletes an existing question.
+
+-   Require Authentication: true
+
+-  Require proper authorization: Question must belong to the current user
+
+-   Request
+    
+    -   Method: DELETE
+    -   URL: /api/questions/questionId
+    -   Body: none
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Successfully deleted",
+          "statusCode": 200
+        }
+-   Error response: Couldn't find a question with the specified id
+    
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Question couldn't be found",
+          "statusCode": 404
         }
