@@ -558,3 +558,54 @@ Deletes an existing question.
           "message": "Question couldn't be found",
           "statusCode": 404
         }
+
+
+## Create an Answer
+
+Creates and returns a new answer.
+
+-   Require Authentication: true
+    
+-   Request
+    
+    -   Method: POST
+    -   URL: /api/questions/answers
+    -   Body: 
+    
+		 ```json
+		{
+			"body": "Answer body",
+		}
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+              "id": 1,
+              "body": "Answer body",
+              "questionId": 1,
+              "userId": 1,
+              "createdAt": "2022-09-13 21:00:00",
+              "updatedAt": "2022-09-13 21:00:00",
+        }
+-   Error Response: Body validation error
+    
+    -   Status Code: 400
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Validation Error",
+          "statusCode": 400,
+          "errors": {
+            "body": "Answer body is required"
+          }
+        }
