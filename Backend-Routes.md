@@ -339,3 +339,49 @@ Returns all the questions.
       ]
     }
     ```
+
+## Get Question by a Question's ID
+
+Returns all the questions.
+
+-   Require Authentication: false
+    
+-   Request
+    
+    -   Method: GET
+    -   URL: /api/questions/questionId
+    -   Body: none
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```
+        {
+          "Questions": [
+            {
+              "id": 1,
+              "title": "Question Title",
+              "body": "Question body",
+              "userId": "demo",
+              "createdAt": "2022-09-13 21:00:00",
+              "updatedAt": "2022-09-13 21:00:00",
+            }
+          ]
+        }
+-   Error response: Couldn't find a Question with the specified id
+    
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```
+        {
+          "message": "Question couldn't be found",
+          "statusCode": 404
+        }
