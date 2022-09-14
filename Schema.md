@@ -6,13 +6,43 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
-| first_name     | string(50)| not null              |
-| last_name      | string(50)| not null              |
+| first_name     | string    | not null              |
+| last_name      | string    | not null              |
 | email          | string    | not null, unique      |
-| username       | string(30)| not null, unique      |
+| username       | string    | not null, unique      |
 | password       | string    | not null              |
-| bio            | string    |                       |
-| session token  | string    | not null              |
-| profile_image  | string    |                       |
-| created_at     | date      | not null              |
-| updated_at     | date      | not null              |
+| profileImage   | string    |                       |
+| createdAt      | date      | not null              |
+| updatedAt      | date      | not null              |
+
+## `Questions`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| title          | string    | not null              |
+| body           | string    | not null              |
+| userId         | integer   | not null              |
+| createdAt      | date      | not null              |
+| updatedAt      | date      | not null              |
+
+## `Answers`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| body           | string    | not null              |
+| questionId     | integer   | not null              |
+| userId         | integer   | not null              |
+| createdAt      | date      | not null              |
+| updatedAt      | date      | not null              |
+
+## `Votes`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| userId         | integer   | not null              |
+| upVote         | string    | not null              |
+| downVote       | string    | not null              |
+| questionId     | integer   | not null              |
+| answerId       | integer   | not null              |
+| createdAt      | date      | not null              |
+| updatedAt      | date      | not null              |
