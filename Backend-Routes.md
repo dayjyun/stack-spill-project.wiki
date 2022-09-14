@@ -330,9 +330,9 @@ Returns all the questions.
       "Questions": [
         {
           "id": 1,
+          "userId": 1,
           "title": "Question Title",
           "body": "Question body",
-          "userId": "demo",
           "createdAt": "2022-09-13 21:00:00",
           "updatedAt": "2022-09-13 21:00:00",
         }
@@ -364,9 +364,9 @@ Returns the details of a song specified by its ID.
           "Questions": [
             {
               "id": 1,
+              "userId": 1,
               "title": "Question Title",
               "body": "Question body",
-              "userId": "demo",
               "createdAt": "2022-09-13 21:00:00",
               "updatedAt": "2022-09-13 21:00:00",
             }
@@ -384,4 +384,43 @@ Returns the details of a song specified by its ID.
         {
           "message": "Question couldn't be found",
           "statusCode": 404
+        }
+
+## Create a Question
+
+Returns all the questions.
+
+-   Require Authentication: true
+    
+-   Request
+    
+    -   Method: POST
+    -   URL: /api/questions
+    -   Body: 
+    
+		 ```json
+		{
+			"title":  "Question Title",
+			"body": "Question body",
+		}
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "Questions": [
+            {
+              "id": 1,
+              "userId": 1,
+              "title": "Question Title",
+              "body": "Question body",
+              "createdAt": "2022-09-13 21:00:00",
+              "updatedAt": "2022-09-13 21:00:00",
+            }
+          ]
         }
