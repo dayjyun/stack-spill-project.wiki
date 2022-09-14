@@ -430,6 +430,8 @@ Creates and returns a new question.
 Updates and returns an existing question.
 
 -   Require Authentication: true
+
+-  Require proper authorization: Question must belong to the current user
     
 -   Request
     
