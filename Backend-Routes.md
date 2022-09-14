@@ -467,7 +467,7 @@ Updates and returns an existing question.
           ]
         }
 
-    -   Error Response: Body validation error
+-   Error Response: Body validation error
     
     -   Status Code: 400
         
