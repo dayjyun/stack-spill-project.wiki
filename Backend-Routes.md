@@ -398,11 +398,11 @@ Creates and returns a new question.
     -   URL: /api/questions
     -   Body: 
     
-		 ```json
-		{
-			"title":  "Question Title",
-			"body": "Question body",
-		}
+	```json
+	{
+	   "title":  "Question Title",
+	   "body": "Question body",
+	}
 -   Successful Response
     
     -   Status Code: 200
@@ -423,6 +423,23 @@ Creates and returns a new question.
               "updatedAt": "2022-09-13 21:00:00",
             }
           ]
+        }
+-   Error Response: Body validation error
+    
+    -   Status Code: 400
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        
+        {
+          "message": "Validation Error",
+          "statusCode": 400,
+          "errors": {
+            "title": "Question title is required",
+            "body": "Question body is required"
+          }
         }
 
 
