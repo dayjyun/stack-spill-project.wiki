@@ -313,7 +313,7 @@ Returns all the questions.
     }
     ```
 
-## Get Question by a Question's ID
+## Get details of a Question from an id
 
 Returns the details of a song specified by its ID.
 
