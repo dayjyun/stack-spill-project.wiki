@@ -660,3 +660,43 @@ Updates and returns an exisiting answer.
 	      "message": "Question couldn't be found",
 	      "statusCode": 404,
 	    }
+
+## Delete an Answer
+
+Deletes an existing answer.
+
+-   Require Authentication: true
+
+-  Require proper authorization: Question must belong to the current user
+
+-   Request
+    
+    -   Method: DELETE
+    -   URL: /api/answers/:answerId
+    -   Body: none
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Successfully deleted",
+          "statusCode": 200
+        }
+-   Error response: Couldn't find an Answer with the specified id
+    
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Answer couldn't be found",
+          "statusCode": 404
+        }
