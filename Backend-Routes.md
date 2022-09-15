@@ -349,7 +349,7 @@ Returns the details of a song specified by its ID.
 -   Request
     
     -   Method: GET
-    -   URL: /api/questions/questionId
+    -   URL: /api/questions/:questionId
     -   Body: none
 -   Successful Response
     
@@ -457,7 +457,7 @@ Updates and returns an existing question.
 -   Request
     
     -   Method: PUT
-    -   URL: /api/questions/questionId
+    -   URL: /api/questions/:questionId
     -   Body: 
     
 		 ```json
@@ -530,7 +530,7 @@ Deletes an existing question.
 -   Request
     
     -   Method: DELETE
-    -   URL: /api/questions/questionId
+    -   URL: /api/questions/:questionId
     -   Body: none
 -   Successful Response
     
@@ -569,7 +569,7 @@ Creates and returns a new answer.
 -   Request
     
     -   Method: POST
-    -   URL: /api/questions/questionId/answers
+    -   URL: /api/questions/:questionId/answers
     -   Body: 
     
 	 ```json
