@@ -19,15 +19,15 @@ Returns a list of Questions created by a specific User
         ```json
         {
            Questions: [
-				{
-					"id": 1,
-					"userId": 1,
-					"title": "Question Title",
-					"body": "Question body",
-					"createdAt": "2022-09-13 21:00:00",
-					"updatedAt": "2022-09-13 21:00:00",
-				},
-		    ],
+			{
+			   "id": 1,
+			   "userId": 1,
+			   "title": "Question Title",
+			   "body": "Question body",
+			   "createdAt": "2022-09-13 21:00:00",
+			   "updatedAt": "2022-09-13 21:00:00",
+			},
+	     ],
         }
 -   Error response: Couldn't find a User with the specified id
     
