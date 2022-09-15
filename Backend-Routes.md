@@ -657,6 +657,6 @@ Updates and returns an exisiting answer.
     	-   Body:
 	    ```json
 	    {
-	        "message": "Question couldn't be found",
-	        "statusCode": 404,
+	      "message": "Question couldn't be found",
+	      "statusCode": 404,
 	    }
