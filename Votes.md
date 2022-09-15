@@ -1,17 +1,12 @@
 ## Get all Upvotes in a Question based on the Question's ID
-Creates and returns a new upvote.
+Returns the details of a vote in a Question
 -   Require Authentication: false
     
 -   Request
     
     -   Method: GET
     -   URL: /api/questions/:questionId/upvotes
-    -   Body: 
-    
-	 ```json
-	{
-		"upvote": 1,
-	}
+    -   Body: none
 -   Successful Response
     
     -   Status Code: 200
@@ -50,12 +45,7 @@ Creates and returns a new upvote.
     
     -   Method: GET
     -   URL: /api/questions/:questionId/downvotes
-    -   Body: 
-    
-	 ```json
-	{
-		"downvote": 1,
-	}
+    -   Body: none
 -   Successful Response
     
     -   Status Code: 200
@@ -182,12 +172,7 @@ Creates and returns a new upvote.
     
     -   Method: GET
     -   URL: /api/answers/:answerId/upvotes
-    -   Body: 
-    
-	 ```json
-	{
-		"upvote": 1,
-	}
+    -   Body: none
 -   Successful Response
     
     -   Status Code: 200
@@ -226,12 +211,7 @@ Creates and returns a new upvote.
     
     -   Method: GET
     -   URL: /api/answers/:answerId/downvotes
-    -   Body: 
-    
-	 ```json
-	{
-		"downvote": 1,
-	}
+    -   Body: none
 -   Successful Response
     
     -   Status Code: 200
