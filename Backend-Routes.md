@@ -609,3 +609,17 @@ Creates and returns a new answer.
             "body": "Answer body is required"
           }
         }
+-Error response: Couldn't find a question with the specified id
+
+    -   Status Code: 404
+
+    -   Headers:
+
+    -   Content-Type: application/json
+
+    -   Body:
+        ```json
+        {
+          "message": "Question couldn't be found",
+          "statusCode": 404
+        }
