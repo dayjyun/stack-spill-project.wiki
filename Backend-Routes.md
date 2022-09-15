@@ -529,7 +529,7 @@ Deletes an existing question.
           "message": "Successfully deleted",
           "statusCode": 200
         }
--   Error response: Couldn't find a question with the specified id
+-   Error response: Couldn't find a Question with the specified id
     
     -   Status Code: 404
         
@@ -650,7 +650,7 @@ Updates and returns an exisiting answer.
             "body": "Answer body is required"
           }
         }
--    Error response: Couldn't find a Question with the specified ID
+-    Error response: Couldn't find an Answer with the specified ID
      -   Status Code: 404
 	 -   Headers:
 			- Content-Type: application/json
