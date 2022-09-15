@@ -409,3 +409,83 @@ Creates and returns a new downvote for an Answer.
           "message": "Answer couldn't be found",
           "statusCode": 404
         }
+
+## Delete an Upvote on an Answer
+
+Deletes an existing Upvote on an Answer.
+
+- Require Authentication: true
+- Require proper authorization: Upvote must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/answers/:answerId/upvotes
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find an Answer with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Answer couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## Delete a Downvote on an Answer
+
+Deletes an existing Downvote on an Answer.
+
+- Require Authentication: true
+- Require proper authorization: Downvote must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/answers/:answerId/downvotes
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find an Answer with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Answer couldn't be found",
+      "statusCode": 404
+    }
+    ```
