@@ -655,8 +655,8 @@ Updates and returns an exisiting answer.
 	 -   Headers:
 			- Content-Type: application/json
     	-   Body:
-	 ```json
-	{
-	   "message": "Question couldn't be found",
-	   "statusCode": 404,
-	}
+	    ```json
+	    {
+	        "message": "Question couldn't be found",
+	        "statusCode": 404,
+	    }
