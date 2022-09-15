@@ -569,13 +569,13 @@ Creates and returns a new answer.
 -   Request
     
     -   Method: POST
-    -   URL: /api/questions/answers
+    -   URL: /api/questions/questionId/answers
     -   Body: 
     
-		 ```json
-		{
-			"body": "Answer body",
-		}
+	 ```json
+	{
+		"body": "Answer body",
+	}
 -   Successful Response
     
     -   Status Code: 200
