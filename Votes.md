@@ -164,6 +164,86 @@ Creates and returns a new downvote for a Question.
           "statusCode": 404
         }
 
+## Delete an Upvote on a Question
+
+Deletes an existing Upvote on a Question.
+
+- Require Authentication: true
+- Require proper authorization: Upvote must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/questions/:questionId/upvotes
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Question with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Question couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## Delete a Downvote on a Question
+
+Deletes an existing Downvote on a Question.
+
+- Require Authentication: true
+- Require proper authorization: Downvote must belong to the current user
+- Request
+
+  - Method: DELETE
+  - URL: /api/questions/:questionId/downvotes
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+- Error response: Couldn't find a Question with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Question couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
 ## Get all Upvotes in an Answer based on the Answer's ID
 Returns the details of an upvote in an Answer.
 -   Require Authentication: false
