@@ -667,7 +667,7 @@ Deletes an existing answer.
 
 -   Require Authentication: true
 
--  Require proper authorization: Question must belong to the current user
+-  Require proper authorization: Answer must belong to the current user
 
 -   Request
     
