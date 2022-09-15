@@ -603,6 +603,48 @@ Creates and returns a new answer.
           "statusCode": 404
         }
 
+## Get details of an Answer from an id
+Returns the details of an answer specified by its id.
+-   Require Authentication: false
+    
+-   Request
+    
+    -   Method: GET
+    -   URL: /api/answers/:answerId
+    -   Body: 
+    
+		 ```json
+		{
+			"body": "Answer body",
+		}
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+              "id": 1,
+              "body": "Answer body",
+              "questionId": 1,
+              "userId": 1,
+              "createdAt": "2022-09-13 21:00:00",
+              "updatedAt": "2022-09-13 21:00:00",
+        }
+-    Error response: Couldn't find an Answer with the specified ID
+     -   Status Code: 404
+	 -   Headers:
+			- Content-Type: application/json
+    	-   Body:
+	    ```json
+	    {
+	      "message": "Question couldn't be found",
+	      "statusCode": 404,
+	    }
+
 ## Edit an Answer
 Updates and returns an exisiting answer.
 -   Require Authentication: true
