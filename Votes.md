@@ -27,7 +27,7 @@ Returns a list of Questions created by a specific User
 			   "createdAt": "2022-09-13 21:00:00",
 			   "updatedAt": "2022-09-13 21:00:00",
 			},
-	     ],
+	       ],
         }
 -   Error response: Couldn't find a User with the specified id
     
@@ -62,7 +62,7 @@ Returns a list of Answers created by a specific User
     -   Body:
         ```json
         {
-           Questions: [
+           Answer: [
 			{
 			   "id": 1,
 			   "userId": 1,
@@ -70,7 +70,7 @@ Returns a list of Answers created by a specific User
 			   "createdAt": "2022-09-13 21:00:00",
 			   "updatedAt": "2022-09-13 21:00:00",
 			},
-	     ],
+	       ],
         }
 -   Error response: Couldn't find a User with the specified id
     
