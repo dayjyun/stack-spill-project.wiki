@@ -602,6 +602,7 @@ Creates and returns a new answer.
           "message": "Question couldn't be found",
           "statusCode": 404
         }
+
 ## Edit an Answer
 Updates and returns an exisiting answer.
 -   Require Authentication: true
@@ -654,8 +655,8 @@ Updates and returns an exisiting answer.
 	 -   Headers:
 			- Content-Type: application/json
     	-   Body:
-	 	```json
-		 {
-		     "message": "Question couldn't be found",
-			 "statusCode": 404,
-		 }
+	 ```json
+	{
+	   "message": "Question couldn't be found",
+	   "statusCode": 404,
+	}
