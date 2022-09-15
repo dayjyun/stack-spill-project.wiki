@@ -401,7 +401,7 @@ Returns all the questions.
     }
     ```
 
-## Get details of a Question from an id
+## Get details of a Question from an ID
 
 Returns the details of a song specified by its ID.
 
@@ -665,7 +665,7 @@ Creates and returns a new answer.
           "statusCode": 404
         }
 
-## Get details of an Answer from an id
+## Get details of an Answer from an ID
 Returns the details of an answer specified by its id.
 -   Require Authentication: false
     
