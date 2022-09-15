@@ -1,5 +1,5 @@
 ## Get all Questions of a User from an ID
-Returns the details of an upvote in a Question
+Returns a list of Questions created by a specific User
 -   Require Authentication: false
     
 -   Request
@@ -17,13 +17,18 @@ Returns the details of an upvote in a Question
     -   Body:
         ```json
         {
-           "id": 1,
-           "userId": 1,
-           "questionId": 1,
-           "createdAt": "2022-09-13 21:00:00",
-           "updatedAt": "2022-09-13 21:00:00",
+           Questions: [
+				{
+					"id": 1,
+				    "userId": 1,
+				    "title": "Question Title",
+				    "body": "Question body",
+				    "createdAt": "2022-09-13 21:00:00",
+				    "updatedAt": "2022-09-13 21:00:00",
+				}
+			]
         }
--   Error response: Couldn't find a Question with the specified id
+-   Error response: Couldn't find a User with the specified id
     
     -   Status Code: 404
         
@@ -33,6 +38,6 @@ Returns the details of an upvote in a Question
     -   Body:
         ```json
         {
-          "message": "Question couldn't be found",
+          "message": "User couldn't be found",
           "statusCode": 404
         }
