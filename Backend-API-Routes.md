@@ -279,7 +279,6 @@ Returns the information about the current user that is logged in.
           "statusCode": 404
         }
 
-
 ## Edit User
 
 Updates and returns existing user in session.
