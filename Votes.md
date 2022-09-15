@@ -77,7 +77,7 @@ Returns the details of a downvote in a Question
         }
         
 ## Create an Upvote for a Question based on the Question's ID
-Creates and returns a new upvote.
+Creates and returns a new upvote for a Question.
 -   Require Authentication: true
     
 -   Request
@@ -121,7 +121,7 @@ Creates and returns a new upvote.
         }
 
 ## Create a Downvote for a Question based on the Question's ID
-Creates and returns a new downvote.
+Creates and returns a new downvote for a Question.
 -   Require Authentication: true
     
 -   Request
@@ -243,7 +243,7 @@ Returns the details of a downvote in an Answer.
         }
 
 ## Create an Upvote for an Answer based on the Answer's ID
-Creates and returns a new upvote.
+Creates and returns a new upvote for an Answer.
 -   Require Authentication: true
     
 -   Request
@@ -287,7 +287,7 @@ Creates and returns a new upvote.
         }
 
 ## Create a Downvote for an Answer based on the Answer's ID
-Creates and returns a new downvote.
+Creates and returns a new downvote for an Answer.
 -   Require Authentication: true
     
 -   Request
