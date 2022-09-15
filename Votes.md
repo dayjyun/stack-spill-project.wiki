@@ -62,7 +62,7 @@ Returns a list of Answers created by a specific User
     -   Body:
         ```json
         {
-           Answer: [
+           Answers: [
 			{
 			   "id": 1,
 			   "userId": 1,
