@@ -49,5 +49,6 @@
 | answerId       | integer   | not null              |
 | createdAt      | date      | not null              |
 | updatedAt      | date      | not null              |
+* `userId` references `Users.id`
 * `questionId` references `Questions.id`
 * `answerId` references `Answers.id`
