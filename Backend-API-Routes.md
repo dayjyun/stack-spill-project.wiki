@@ -68,7 +68,6 @@ information.
       "lastName": "One",
       "email": "demo@user.com",
       "username": "demo",
-      "profileImage": "Image URL"
       "token": "",
     }
     ```
@@ -123,7 +122,6 @@ user's information.
       "username": "demo",
       "email": "demo@user.io",
       "password": "hashed password",
-      "profileImage": "Image URL",
     }
     ```
 
@@ -140,7 +138,6 @@ user's information.
       "lastName": "One",
       "username": "demo",
       "email": "demo@user.io",
-      "profileImage": "Image URL",
       "token": ""
     }
     ```
@@ -206,7 +203,6 @@ Returns all the users.
           "lastName": "One",
           "username": "demo",
           "email": "demo@user.io",
-          "profileImage": "Image URL"
         }
       ]
     }
@@ -235,13 +231,12 @@ Returns the information about the current user that is logged in.
 	   "lastName": "Lition",
 	   "email": "demo@user.io",
 	   "username": "demo",
-	   "profileImage": "Image URL",
 	  }
     ```
 
 ## Get a User by an ID
 
-Returns the information about the current user that is logged in.
+Returns the information about the user using ID.
 
 * Require Authentication: true
 * Request
@@ -262,7 +257,6 @@ Returns the information about the current user that is logged in.
 	   "lastName": "Lition",
 	   "email": "demo@user.io",
 	   "username": "demo",
-	   "profileImage": "Image URL",
 	  }
     ```
 -   Error response: Couldn't find a User with the specified id
@@ -298,7 +292,6 @@ Updates and returns existing user in session.
        "lastName": "One",
        "username": "newdemo",
        "email": "demo@user.io",
-       "profileImage": "Image URL"
     }
     ```
 - Successful Response
@@ -315,7 +308,6 @@ Updates and returns existing user in session.
         "lastName": "One",
         "username": "newdemo",
         "email": "demo@user.io",
-        "profileImage": "Image URL"
         "createdAt": "2022-09-13 21:00:00",
         "updatedAt": "2022-09-13 21:00:00",
     }
