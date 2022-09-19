@@ -24,6 +24,7 @@
 | userId         | integer   | not null              |
 | createdAt      | date      | not null              |
 | updatedAt      | date      | not null              |
+* `userId` references `Users.id`
 
 ## `Answers`
 | Column Name    | Data Type | Details               |
@@ -34,6 +35,8 @@
 | userId         | integer   | not null              |
 | createdAt      | date      | not null              |
 | updatedAt      | date      | not null              |
+* `questionId` references `Users.id`
+* `userId` references `Users.id`
 
 ## `Votes`
 | Column Name    | Data Type | Details               |
@@ -46,3 +49,5 @@
 | answerId       | integer   | not null              |
 | createdAt      | date      | not null              |
 | updatedAt      | date      | not null              |
+* `questionId` references `Questions.id`
+* `answerId` references `Answers.id`
