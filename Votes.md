@@ -1,5 +1,5 @@
 ## Get all Votes in a Question based on the Question's ID
-Returns the count of an Votes in a Question
+Returns the count of Votes in a Question
 -   Require Authentication: false
     
 -   Request
@@ -86,7 +86,7 @@ Creates and returns a new Vote for a Question.
 Deletes an existing Upvote on a Question.
 
 - Require Authentication: true
-- Require proper authorization: Upvote must belong to the current user
+- Require proper authorization: Vote must belong to the current user
 - Request
 
   - Method: DELETE
@@ -121,14 +121,14 @@ Deletes an existing Upvote on a Question.
     }
     ```
 
-## Get all Upvotes in an Answer based on the Answer's ID
-Returns the details of an upvote in an Answer.
+## Get all Votes in an Answer based on the Answer's ID
+Returns the count of Votes in an Answer.
 -   Require Authentication: false
     
 -   Request
     
     -   Method: GET
-    -   URL: /api/answers/:answerId/upvotes
+    -   URL: /api/answers/:answerId/votes
     -   Body: none
 -   Successful Response
     
@@ -160,19 +160,19 @@ Returns the details of an upvote in an Answer.
           "statusCode": 404
         }
 
-## Create an Upvote for an Answer based on the Answer's ID
-Creates and returns a new upvote for an Answer.
+## Create a Vote for an Answer based on the Answer's ID
+Creates and returns a new Vote for an Answer.
 -   Require Authentication: true
     
 -   Request
     
     -   Method: POST
-    -   URL: /api/answers/:answerId/upvotes
+    -   URL: /api/answers/:answerId/votes
     -   Body: 
     
 	 ```json
 	{
-		"upvote": 1,
+		"vote": true/false,
 	}
 -   Successful Response
     
@@ -204,16 +204,16 @@ Creates and returns a new upvote for an Answer.
           "statusCode": 404
         }
 
-## Delete an Upvote on an Answer
+## Delete an Vote on an Answer
 
-Deletes an existing Upvote on an Answer.
+Deletes an existing Vote on an Answer.
 
 - Require Authentication: true
-- Require proper authorization: Upvote must belong to the current user
+- Require proper authorization: Vote must belong to the current user
 - Request
 
   - Method: DELETE
-  - URL: /api/answers/:answerId/upvotes
+  - URL: /api/answers/:answerId/votes
   - Body: none
 
 - Successful Response
