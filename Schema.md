@@ -1,6 +1,6 @@
 # DB Schema
 
-![Schema](https://stack-spill-project.s3.us-east-2.amazonaws.com/Stack+Spill+Project.png)
+![Schema](https://stack-spill-project.s3.us-east-2.amazonaws.com/Stack+Clone+Schema.png)
 
 ## `Users`
 | Column Name    | Data Type | Details               |
