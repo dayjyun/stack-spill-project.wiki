@@ -81,9 +81,9 @@ Creates and returns a new Vote for a Question.
           "statusCode": 404
         }
 
-## Delete an Vote on a Question
+## Delete a Vote on a Question
 
-Deletes an existing Upvote on a Question.
+Deletes an existing Vote on a Question.
 
 - Require Authentication: true
 - Require proper authorization: Vote must belong to the current user
@@ -204,7 +204,7 @@ Creates and returns a new Vote for an Answer.
           "statusCode": 404
         }
 
-## Delete an Vote on an Answer
+## Delete a Vote on an Answer
 
 Deletes an existing Vote on an Answer.
 
