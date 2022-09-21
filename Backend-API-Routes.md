@@ -589,6 +589,38 @@ Updates and returns an existing question.
           "message": "Question couldn't be found",
           "statusCode": 404
         }
+
+## Get all Answers
+
+Returns all the answers.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/answers
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    [
+        {
+          "id": 1,
+          "userId": 1,
+          "questionId": 2,
+          "body": "Question body",
+          "createdAt": "2022-09-13 21:00:00",
+          "updatedAt": "2022-09-13 21:00:00",
+        }
+    ]
+    ```
+
 ## Delete a Question
 
 Deletes an existing question.
