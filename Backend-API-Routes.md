@@ -551,16 +551,12 @@ Updates and returns an existing question.
     -   Body:
         ```json
         {
-          "Questions": [
-            {
-              "id": 1,
-              "userId": 1,
-              "title": "Question Title",
-              "body": "Question body",
-              "createdAt": "2022-09-13 21:00:00",
-              "updatedAt": "2022-09-13 21:00:00",
-            }
-          ]
+           "id": 1,
+           "userId": 1,
+           "title": "Question Title",
+           "body": "Question body",
+           "createdAt": "2022-09-13 21:00:00",
+           "updatedAt": "2022-09-13 21:00:00",
         }
 -   Error Response: Body validation error
     
