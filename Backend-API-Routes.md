@@ -710,12 +710,12 @@ Returns the details of an answer specified by its id.
     -   Body:
         ```json
         {
-              "id": 1,
-              "body": "Answer body",
-              "questionId": 1,
-              "userId": 1,
-              "createdAt": "2022-09-13 21:00:00",
-              "updatedAt": "2022-09-13 21:00:00",
+            "id": 1,
+            "body": "Answer body",
+            "questionId": 1,
+            "userId": 1,
+            "createdAt": "2022-09-13 21:00:00",
+            "updatedAt": "2022-09-13 21:00:00",
         }
 -    Error response: Couldn't find an Answer with the specified ID
      -   Status Code: 404
