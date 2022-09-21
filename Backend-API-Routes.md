@@ -195,8 +195,7 @@ Returns all the users.
   - Body:
 
     ```json
-    {
-      "Users": [
+    [
         {
           "id": 1,
           "firstName": "Demo",
@@ -204,8 +203,7 @@ Returns all the users.
           "username": "demo",
           "email": "demo@user.io",
         }
-      ]
-    }
+    ]
     ```
 
 ## Get the Current User
