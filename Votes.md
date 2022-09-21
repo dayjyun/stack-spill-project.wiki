@@ -19,7 +19,9 @@ Returns the count of Votes in a Question
         {
            "id": 1,
            "userId": 1,
+           "vote": true,
            "questionId": 1,
+           "answerId": null,
            "createdAt": "2022-09-13 21:00:00",
            "updatedAt": "2022-09-13 21:00:00",
         }
@@ -142,6 +144,8 @@ Returns the count of Votes in an Answer.
         {
            "id": 1,
            "userId": 1,
+           "vote": true,
+           "questionId": null,
            "answerId": 1,
            "createdAt": "2022-09-13 21:00:00",
            "updatedAt": "2022-09-13 21:00:00",
