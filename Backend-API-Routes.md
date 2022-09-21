@@ -195,15 +195,13 @@ Returns all the users.
   - Body:
 
     ```json
-    [
-        {
-          "id": 1,
-          "firstName": "Demo",
-          "lastName": "One",
-          "username": "demo",
-          "email": "demo@user.io",
-        }
-    ]
+      {
+        "id": 1,
+        "firstName": "Demo",
+        "lastName": "One",
+        "username": "demo",
+        "email": "demo@user.io",
+      }
     ```
 
 ## Get the Current User
