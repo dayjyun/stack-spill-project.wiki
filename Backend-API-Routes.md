@@ -652,7 +652,7 @@ Creates and returns a new answer.
 -   Request
     
     -   Method: POST
-    -   URL: /api/questions/:questionId/answers
+    -   URL: /api/questions/:questionId
     -   Body: 
     
 	 ```json
