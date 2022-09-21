@@ -858,6 +858,38 @@ Deletes an existing answer.
           "statusCode": 404
         }
 
+## Get all Votes
+
+Returns all the votes.
+
+- Require Authentication: false
+- Request
+
+  - Method: GET
+  - URL: /api/votes
+  - Body: none
+
+- Successful Response
+
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    [
+        {
+          "id": 1,
+          "userId": 1,
+          "vote": true,
+          "questionId": 2,
+          "answerId": null,
+          "createdAt": "2022-09-13 21:00:00",
+          "updatedAt": "2022-09-13 21:00:00",
+        }
+    ]
+    ```
+
 ## Get all Votes in a Question based on the Question's ID
 Returns the count of Votes in a Question
 -   Require Authentication: false
