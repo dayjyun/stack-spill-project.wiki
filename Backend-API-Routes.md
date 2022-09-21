@@ -443,7 +443,6 @@ Returns the details of a song specified by its ID.
     -   Body:
         ```json
         {
-          "Questions": [
             {
               "id": 1,
               "userId": 1,
@@ -458,9 +457,9 @@ Returns the details of a song specified by its ID.
                  "questionId": 1,
                  "body": "Answer body"
                 },
-              ]
+              ],
+              "votes": 1,
             }
-          ]
         }
 -   Error response: Couldn't find a Question with the specified id
     
