@@ -498,8 +498,6 @@ Creates and returns a new question.
         -   Content-Type: application/json
     -   Body:
         ```json
-        {
-          "Questions": [
             {
               "id": 1,
               "userId": 1,
@@ -508,8 +506,7 @@ Creates and returns a new question.
               "createdAt": "2022-09-13 21:00:00",
               "updatedAt": "2022-09-13 21:00:00",
             }
-          ]
-        }
+
 -   Error Response: Body validation error
     
     -   Status Code: 400
