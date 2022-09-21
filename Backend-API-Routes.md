@@ -410,8 +410,7 @@ Returns all the questions.
   - Body:
 
     ```json
-    {
-      "Questions": [
+    [
         {
           "id": 1,
           "userId": 1,
@@ -420,8 +419,7 @@ Returns all the questions.
           "createdAt": "2022-09-13 21:00:00",
           "updatedAt": "2022-09-13 21:00:00",
         }
-      ]
-    }
+    ]
     ```
 
 ## Get details of a Question from an ID
