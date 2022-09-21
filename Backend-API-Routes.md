@@ -740,7 +740,7 @@ Updates and returns an exisiting answer.
     -   Body: 
 	    ```json
 	    {
-		    "body": "Answer body",
+		  "body": "Answer body",
 		}
 -   Successful Response
     
@@ -752,12 +752,12 @@ Updates and returns an exisiting answer.
     -   Body:
         ```json
         {
-              "id": 1,
-              "body": "Answer body",
-              "questionId": 1,
-              "userId": 1,
-              "createdAt": "2022-09-13 21:00:00",
-              "updatedAt": "2022-09-13 21:00:00",
+            "id": 1,
+            "body": "Answer body",
+            "questionId": 1,
+            "userId": 1,
+            "createdAt": "2022-09-13 21:00:00",
+            "updatedAt": "2022-09-13 21:00:00",
         }
 -   Error Response: Body validation error
     
