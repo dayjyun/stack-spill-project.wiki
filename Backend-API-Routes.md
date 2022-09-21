@@ -463,6 +463,14 @@ Returns the details of a song specified by its ID.
               "body": "Question body",
               "createdAt": "2022-09-13 21:00:00",
               "updatedAt": "2022-09-13 21:00:00",
+              "Answers": [
+                {
+                 "id": 1,
+                 "userId": 2,
+                 "questionId": 1,
+                 "body": "Answer body"
+                },
+              ]
             }
           ]
         }
