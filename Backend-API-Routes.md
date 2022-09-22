@@ -525,6 +525,7 @@ Creates and returns a new question.
             "body": "Question body is required"
           }
         }
+
 ## Edit a Question
 Updates and returns an existing question.
 -   Require Authentication: true
@@ -961,6 +962,70 @@ Creates and returns a new Vote for a Question.
            "createdAt": "2022-09-13 21:00:00",
            "updatedAt": "2022-09-13 21:00:00",
         }
+-   Error response: Couldn't find a Question with the specified id
+    
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Question couldn't be found",
+          "statusCode": 404
+        }
+
+## Edit a Vote
+Updates and returns an existing vote.
+-   Require Authentication: true
+-  Require proper authorization: Vote must belong to the current user
+    
+-   Request
+    
+    -   Method: PUT
+    -   URL: /api/questions/:questionId/votes
+    -   Body: 
+    
+		 ```json
+		{
+			"vote":  true,
+		}
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+           "id": 1,
+           "userId": 1,
+           "vote": true,
+           "questionId": 1,
+           "answerId": null,
+           "createdAt": "2022-09-13 21:00:00",
+           "updatedAt": "2022-09-13 21:00:00",
+        }
+-   Error Response: Body validation error
+    
+    -   Status Code: 400
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+	    {
+	      "message": "Validation Error",
+          "statusCode": 400,
+          "errors": {
+            "vote": "Vote is required",
+          }
+        }
+        
 -   Error response: Couldn't find a Question with the specified id
     
     -   Status Code: 404
