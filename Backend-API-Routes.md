@@ -1165,6 +1165,70 @@ Creates and returns a new Vote for an Answer.
           "statusCode": 404
         }
 
+## Edit a Vote for an Answer
+Updates and returns an existing vote.
+-   Require Authentication: true
+-  Require proper authorization: Vote must belong to the current user
+    
+-   Request
+    
+    -   Method: PUT
+    -   URL: /api/answers/:answerId/votes
+    -   Body: 
+    
+		 ```json
+		{
+			"vote":  true,
+		}
+-   Successful Response
+    
+    -   Status Code: 200
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+           "id": 1,
+           "userId": 1,
+           "vote": true,
+           "questionId": null,
+           "answerId": true,
+           "createdAt": "2022-09-13 21:00:00",
+           "updatedAt": "2022-09-13 21:00:00",
+        }
+-   Error Response: Body validation error
+    
+    -   Status Code: 400
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+	    {
+	      "message": "Validation Error",
+          "statusCode": 400,
+          "errors": {
+            "vote": "Vote is required",
+          }
+        }
+        
+-   Error response: Couldn't find an Answer with the specified id
+    
+    -   Status Code: 404
+        
+    -   Headers:
+        
+        -   Content-Type: application/json
+    -   Body:
+        ```json
+        {
+          "message": "Answer couldn't be found",
+          "statusCode": 404
+        }
+
 ## Delete a Vote on an Answer
 
 Deletes an existing Vote on an Answer.
