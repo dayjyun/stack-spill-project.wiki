@@ -976,7 +976,7 @@ Creates and returns a new Vote for a Question.
           "statusCode": 404
         }
 
-## Edit a Vote
+## Edit a Vote for a Question
 Updates and returns an existing vote.
 -   Require Authentication: true
 -  Require proper authorization: Vote must belong to the current user
